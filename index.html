@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enterprise Dashboard - Responsive Design Tokens</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="dashboard-wrapper">
+    <header class="topbar">
+      <h1>Enterprise Analytics Dashboard</h1>
+      <button class="theme-btn" id="themeToggle">Toggle Dark / Light</button>
+    </header>
+
+    <main class="dashboard-grid">
+      <section class="card">
+        <p class="card-label">Total Revenue</p>
+        <p class="card-value">₹4,82,500</p>
+      </section>
+
+      <section class="card">
+        <p class="card-label">Active Users</p>
+        <p class="card-value">12,480</p>
+      </section>
+
+      <section class="card">
+        <p class="card-label">Conversion Rate</p>
+        <p class="card-value">4.8%</p>
+      </section>
+
+      <section class="card">
+        <p class="card-label">System Uptime</p>
+        <p class="card-value">99.98%</p>
+      </section>
+
+      <section class="card card-wide">
+        <p class="card-label">Performance Overview</p>
+        <p>Mobile-first fluid grid with glassmorphism cards and zero horizontal overflow.</p>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const btn = document.getElementById('themeToggle');
+    btn.addEventListener('click', () => {
+      const html = document.documentElement;
+      html.dataset.theme = html.dataset.theme === 'dark' ? 'light' : 'dark';
+    });
+  </script>
+</body>
+</html>
